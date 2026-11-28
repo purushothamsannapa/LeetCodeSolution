@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0347-top-k-frequent-elements) |
+| [0643-maximum-average-subarray-i](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0643-maximum-average-subarray-i) |
 ## Hash Table
 |  |
 | ------- |
@@ -135,4 +136,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Sliding Window
+|  |
+| ------- |
+| [0643-maximum-average-subarray-i](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0643-maximum-average-subarray-i) |
 <!---LeetCode Topics End-->
