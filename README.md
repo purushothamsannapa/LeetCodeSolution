@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0643-maximum-average-subarray-i) |
 | [0881-boats-to-save-people](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0881-boats-to-save-people) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
+| [1921-eliminate-maximum-number-of-monsters](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/1921-eliminate-maximum-number-of-monsters) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 | [3207-maximum-points-after-enemy-battles](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/3207-maximum-points-after-enemy-battles) |
 ## Hash Table
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0347-top-k-frequent-elements) |
 | [0881-boats-to-save-people](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0881-boats-to-save-people) |
+| [1921-eliminate-maximum-number-of-monsters](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/1921-eliminate-maximum-number-of-monsters) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 ## Divide and Conquer
 |  |
@@ -165,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0881-boats-to-save-people) |
+| [1921-eliminate-maximum-number-of-monsters](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/1921-eliminate-maximum-number-of-monsters) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 | [3207-maximum-points-after-enemy-battles](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/3207-maximum-points-after-enemy-battles) |
 ## Timsort
