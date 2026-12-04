@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-boats-to-save-people](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0881-boats-to-save-people) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
+| [3207-maximum-points-after-enemy-battles](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/3207-maximum-points-after-enemy-battles) |
 ## Hash Table
 |  |
 | ------- |
@@ -165,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0881-boats-to-save-people](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0881-boats-to-save-people) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
+| [3207-maximum-points-after-enemy-battles](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/3207-maximum-points-after-enemy-battles) |
 ## Timsort
 |  |
 | ------- |
