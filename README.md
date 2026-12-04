@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0088-merge-sorted-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0217-contains-duplicate) |
+| [0283-move-zeroes](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0283-move-zeroes) |
 | [0347-top-k-frequent-elements](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0347-top-k-frequent-elements) |
 | [0643-maximum-average-subarray-i](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0643-maximum-average-subarray-i) |
 | [0881-boats-to-save-people](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0881-boats-to-save-people) |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0088-merge-sorted-array](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0125-valid-palindrome) |
+| [0283-move-zeroes](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0344-reverse-string) |
 | [0881-boats-to-save-people](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0881-boats-to-save-people) |
 ## Sorting
