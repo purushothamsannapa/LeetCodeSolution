@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0066-plus-one) |
 | [0068-text-justification](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0068-text-justification) |
 | [0088-merge-sorted-array](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0088-merge-sorted-array) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0283-move-zeroes) |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0088-merge-sorted-array](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0125-valid-palindrome) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0344-reverse-string) |
 | [0881-boats-to-save-people](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0881-boats-to-save-people) |
@@ -164,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0209-minimum-size-subarray-sum) |
 ## Prefix Sum
 |  |
