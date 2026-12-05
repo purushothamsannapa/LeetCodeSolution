@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0049-group-anagrams](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0049-group-anagrams) |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0088-merge-sorted-array](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0088-merge-sorted-array) |
@@ -175,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0011-container-with-most-water) |
 | [0881-boats-to-save-people](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/0881-boats-to-save-people) |
 | [1921-eliminate-maximum-number-of-monsters](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/1921-eliminate-maximum-number-of-monsters) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/purushothamsannapa/LeetCodeSolution/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
